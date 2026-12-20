@@ -277,6 +277,7 @@ function endGame(result, cause) {
     `Seed ${state.seed}`;
   const next = win && i < MISSIONS.length - 1 ? MISSIONS[i + 1] : null;
   $("end-next").hidden = !next;
+  $("end-expeditions").hidden = !win;
   $("end").hidden = false;
   (next ? $("end-next") : $("end-retry")).focus();
 }
